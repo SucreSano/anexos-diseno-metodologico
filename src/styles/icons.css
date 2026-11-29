@@ -1,0 +1,65 @@
+/* Generado por scripts/generate-icons-css.mjs · Bootstrap Icons (MIT) */
+@font-face {
+  font-family: 'bootstrap-icons';
+  font-display: block;
+  src: url('../assets/fonts/bootstrap-icons.woff2') format('woff2'),
+       url('../assets/fonts/bootstrap-icons.woff') format('woff');
+}
+
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -0.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bi-arrow-counterclockwise::before { content: "\f117"; }
+.bi-arrow-return-right::before { content: "\f132"; }
+.bi-arrow-right::before { content: "\f138"; }
+.bi-arrow-right-short::before { content: "\f135"; }
+.bi-bootstrap-fill::before { content: "\f1a6"; }
+.bi-box-arrow-up-right::before { content: "\f1c5"; }
+.bi-calendar3::before { content: "\f214"; }
+.bi-car-front-fill::before { content: "\f7e0"; }
+.bi-chat-dots::before { content: "\f24a"; }
+.bi-chat-dots-fill::before { content: "\f249"; }
+.bi-check-circle::before { content: "\f26b"; }
+.bi-clipboard2-pulse::before { content: "\f730"; }
+.bi-clock-history::before { content: "\f292"; }
+.bi-collection::before { content: "\f2cc"; }
+.bi-cone-striped::before { content: "\f2d2"; }
+.bi-cpu::before { content: "\f2d6"; }
+.bi-diagram-3::before { content: "\f2ee"; }
+.bi-download::before { content: "\f30a"; }
+.bi-ev-station::before { content: "\f83a"; }
+.bi-exclamation-triangle::before { content: "\f33b"; }
+.bi-file-earmark-pdf::before { content: "\f63e"; }
+.bi-file-earmark-text::before { content: "\f38b"; }
+.bi-folder2-open::before { content: "\f3d8"; }
+.bi-heart::before { content: "\f417"; }
+.bi-heart-fill::before { content: "\f415"; }
+.bi-hexagon-fill::before { content: "\f41b"; }
+.bi-house-door::before { content: "\f423"; }
+.bi-info-circle::before { content: "\f431"; }
+.bi-journal-check::before { content: "\f43e"; }
+.bi-lightning-charge::before { content: "\f46d"; }
+.bi-list::before { content: "\f479"; }
+.bi-moon-stars::before { content: "\f496"; }
+.bi-robot::before { content: "\f6b1"; }
+.bi-search::before { content: "\f52a"; }
+.bi-send::before { content: "\f6c0"; }
+.bi-share::before { content: "\f52e"; }
+.bi-shield-check::before { content: "\f52f"; }
+.bi-sun::before { content: "\f5a2"; }
+.bi-tools::before { content: "\f5db"; }
+.bi-translate::before { content: "\f658"; }
+.bi-trash3::before { content: "\f78b"; }
+.bi-x-lg::before { content: "\f659"; }
